@@ -1,0 +1,15 @@
+{
+  "name": "beach-world-vr-relay",
+  "version": "1.0.0",
+  "description": "Production WebSocket signaling and multiplayer relay server for Beach World VR Co-Op (Quest 2 / Quest 3 / Desktop).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
